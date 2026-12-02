@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://randomuser.me https://images.unsplash.com https://berber-demo.pages.dev data:; connect-src 'self' https://berber-demo.pages.dev; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'self'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İletişim</title>
+  <link rel="icon" href="/berber-demo/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/berber-demo/style.css">
+</head>
+<body data-page="contact">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow">Bize ulaşın</span>
+        <h1>İletişim ve <em>çalışma saatleri</em></h1>
+        <p>Bizi arayabilir, adresimize uğrayabilir ya da online randevu alabilirsiniz.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="info-grid">
+          <div class="info-card">
+            <div class="bubble"><svg class="ico" aria-hidden="true"><use href="/berber-demo/icons.svg#pin"></use></svg></div>
+            <h3>Adres</h3>
+            <p id="address"></p>
+            <a id="link-map" target="_blank" rel="noopener">Haritada aç →</a>
+          </div>
+          <div class="info-card">
+            <div class="bubble"><svg class="ico" aria-hidden="true"><use href="/berber-demo/icons.svg#phone"></use></svg></div>
+            <h3>Telefon</h3>
+            <a data-phone href="#"></a>
+            <p class="muted">Randevu için arayabilirsiniz.</p>
+          </div>
+          <div class="info-card" id="email-card">
+            <div class="bubble"><svg class="ico" aria-hidden="true"><use href="/berber-demo/icons.svg#mail"></use></svg></div>
+            <h3>E-posta</h3>
+            <a id="email" href="#"></a>
+          </div>
+          <div class="info-card" id="social-card">
+            <div class="bubble"><svg class="ico" aria-hidden="true"><use href="/berber-demo/icons.svg#instagram"></use></svg></div>
+            <h3>Sosyal medya</h3>
+            <a id="link-ig" target="_blank" rel="noopener" hidden>Instagram →</a>
+            <a id="link-web" target="_blank" rel="noopener" hidden>Web sitemiz →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow">Saatler</span>
+          <h2>Çalışma <em>saatleri</em></h2>
+          <p><span class="badge" id="open-badge"></span></p>
+        </div>
+        <ul class="hours" id="hours-list"></ul>
+      </div>
+    </section>
+
+    <section class="cta" data-booking>
+      <div class="wrap">
+        <span class="eyebrow">Randevu</span>
+        <h2>Sıra beklemeyin, <em>randevu alın</em></h2>
+        <div class="actions"><a class="btn" href="/berber-demo/randevu">Randevu Al</a></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+
+  <script src="/berber-demo/api-base.js"></script>
+  <script src="/berber-demo/common.js"></script>
+  <script src="/berber-demo/layout.js"></script>
+  <script src="/berber-demo/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://randomuser.me https://images.unsplash.com https://berber-demo.pages.dev data:; connect-src 'self' https://berber-demo.pages.dev; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'self'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hizmetler</title>
+  <link rel="icon" href="/berber-demo/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/berber-demo/style.css">
+</head>
+<body data-page="services">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow">Neler sunuyoruz</span>
+        <h1>Hizmetler ve <em>fiyatlar</em></h1>
+        <p>Süreler ve fiyatlar net. Randevu alırken seçtiğiniz hizmete göre size uygun saatler gösterilir.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="cards" id="service-list"></div>
+      </div>
+    </section>
+
+    <section class="cta" data-booking>
+      <div class="wrap">
+        <span class="eyebrow">Randevu</span>
+        <h2>Hemen randevu <em>alın</em></h2>
+        <p>Hizmetinizi seçin, size uygun saati ayırın.</p>
+        <div class="actions"><a class="btn" href="/berber-demo/randevu">Randevu Al</a></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+
+  <script src="/berber-demo/api-base.js"></script>
+  <script src="/berber-demo/common.js"></script>
+  <script src="/berber-demo/layout.js"></script>
+  <script src="/berber-demo/site.js"></script>
+</body>
+</html>

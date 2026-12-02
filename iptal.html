@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://randomuser.me https://images.unsplash.com https://berber-demo.pages.dev data:; connect-src 'self' https://berber-demo.pages.dev; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'self'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Randevu İptali</title>
+  <link rel="icon" href="/berber-demo/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/berber-demo/style.css">
+</head>
+<body data-page="cancel">
+  <div id="site-header"></div>
+
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">Randevu işlemleri</span>
+      <h1>Randevu <em>iptali</em></h1>
+      <p>Randevu alırken verilen 6 haneli kodu ve telefon numaranızı girin.</p>
+    </div>
+  </section>
+
+  <main class="wrap page">
+    <div class="narrow">
+      <form class="card-form" id="find-form" novalidate>
+        <label>Cep telefonu
+          <input type="tel" id="phone" required>
+        </label>
+        <label>İptal kodu
+          <input type="text" id="code" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABC123" required>
+        </label>
+        <p class="err-text" id="msg" role="alert"></p>
+        <button class="btn block" type="submit" id="find-btn">Randevumu bul</button>
+      </form>
+
+      <div class="card-form" id="result" hidden>
+        <h2>Randevunuz</h2>
+        <div class="found">
+          <strong id="r-when"></strong>
+          <span id="r-what"></span>
+        </div>
+        <p class="err-text" id="r-msg" role="alert"></p>
+        <div id="r-actions">
+          <button class="btn danger block" type="button" id="cancel-btn">Randevuyu iptal et</button>
+        </div>
+        <div id="r-confirm" hidden>
+          <p>Bu randevu iptal edilecek. Emin misiniz?</p>
+          <div class="row-actions">
+            <button class="btn danger" type="button" id="yes">Evet, iptal et</button>
+            <button class="btn ghost" type="button" id="no">Vazgeç</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="done" id="cancelled" hidden>
+        <div class="done-ico"><svg class="ico" aria-hidden="true"><use href="/berber-demo/icons.svg#check"></use></svg></div>
+        <h2>Randevunuz iptal edildi</h2>
+        <p>Saat başkaları için tekrar açıldı. İsterseniz yeni bir randevu alabilirsiniz.</p>
+        <a class="btn" href="/berber-demo/randevu">Yeni randevu al</a>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="/berber-demo/api-base.js"></script>
+  <script src="/berber-demo/common.js"></script>
+  <script src="/berber-demo/layout.js"></script>
+  <script src="/berber-demo/iptal.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://randomuser.me https://images.unsplash.com https://berber-demo.pages.dev data:; connect-src 'self' https://berber-demo.pages.dev; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'self'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hakkımızda</title>
+  <link rel="icon" href="/berber-demo/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/berber-demo/style.css">
+</head>
+<body data-page="about">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow">Biz kimiz</span>
+        <h1>Hikâyemiz ve <em>ustalarımız</em></h1>
+        <p id="since-line"></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap split rev">
+        <div class="split-img"><img id="about-img" alt="" width="1100" height="1375" loading="lazy"></div>
+        <div>
+          <span class="eyebrow">Hakkımızda</span>
+          <h2>Geleneksel ustalık, <em>modern tarz</em></h2>
+          <p class="muted" id="story-1"></p>
+          <p class="muted" id="story-2"></p>
+          <ul class="stats" id="stats"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <div class="head"><span class="eyebrow">Değerlerimiz</span><h2>Bizi <em>biz yapan</em></h2></div>
+        <div class="values" id="values"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="head"><span class="eyebrow">Ekibimiz</span><h2>Ustalarımız</h2></div>
+        <div class="team" id="team"></div>
+      </div>
+    </section>
+
+    <section class="cta" data-booking>
+      <div class="wrap">
+        <span class="eyebrow">Randevu</span>
+        <h2>Ustalarımızla <em>tanışın</em></h2>
+        <p>Dilediğiniz ustayı ve saati seçerek randevunuzu oluşturun.</p>
+        <div class="actions"><a class="btn" href="/berber-demo/randevu">Randevu Al</a></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+
+  <script src="/berber-demo/api-base.js"></script>
+  <script src="/berber-demo/common.js"></script>
+  <script src="/berber-demo/layout.js"></script>
+  <script src="/berber-demo/site.js"></script>
+</body>
+</html>

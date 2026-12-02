@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://randomuser.me https://images.unsplash.com https://berber-demo.pages.dev data:; connect-src 'self' https://berber-demo.pages.dev; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'self'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Berber</title>
+  <meta name="description" content="Klasik ustalık, modern tarz. Online randevu ile sıra beklemeyin.">
+  <link rel="icon" href="/berber-demo/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/berber-demo/style.css">
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+  <main>
+    <section class="hero">
+      <img class="hero-img" id="hero-img" alt="" width="1800" height="1200">
+      <div class="hero-shade"></div>
+      <div class="wrap hero-inner">
+        <span class="kicker" id="hero-kicker"></span>
+        <h1><span id="hero-title"></span> <em id="hero-accent"></em></h1>
+        <p id="hero-text"></p>
+        <div class="actions">
+          <a class="btn" href="/berber-demo/randevu" data-booking>Randevu Al</a>
+          <a class="btn ghost" href="/berber-demo/hizmetler">Hizmetlerimiz</a>
+        </div>
+      </div>
+      <div class="scroll-cue">Aşağı kaydır</div>
+    </section>
+
+    <section>
+      <div class="wrap split">
+        <div class="split-img"><img id="about-img" alt="" width="1100" height="1375" loading="lazy"></div>
+        <div>
+          <span class="eyebrow">Hakkımızda</span>
+          <h2>Saçı sanata <em>dönüştürüyoruz</em></h2>
+          <p class="muted" id="story-1"></p>
+          <p class="muted" id="story-2"></p>
+          <ul class="stats" id="stats"></ul>
+          <div class="actions left"><a class="btn ghost" href="/berber-demo/hakkimizda">Daha fazla</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow">Neler sunuyoruz</span>
+          <h2>Hizmetlerimiz</h2>
+          <p>Fiyatlar ve süreler net, sürpriz yok.</p>
+        </div>
+        <div class="cards" id="service-list"></div>
+        <div class="more"><a href="/berber-demo/hizmetler">Tüm hizmetleri gör</a></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow">Portfolyo</span>
+          <h2>İşlerimizden <em>örnekler</em></h2>
+        </div>
+        <div class="work" id="work"></div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow">Ekibimiz</span>
+          <h2>Ustalarımız</h2>
+          <p>Deneyimli ellerde, huzurlu bir tıraş.</p>
+        </div>
+        <div class="team" id="team"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow">Yorumlar</span>
+          <h2>Müşterilerimiz ne <em>diyor?</em></h2>
+        </div>
+        <div class="quotes" id="quotes"></div>
+      </div>
+    </section>
+
+    <section class="cta" data-booking>
+      <div class="wrap">
+        <span class="eyebrow">Randevu</span>
+        <h2>Hemen randevu <em>alın</em></h2>
+        <p>Size uygun saati seçin, ustanız sizi bekliyor olsun.</p>
+        <div class="actions">
+          <a class="btn" href="/berber-demo/randevu">Randevu Al</a>
+          <a class="btn ghost" href="/berber-demo/iletisim">İletişim bilgileri</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+
+  <script src="/berber-demo/api-base.js"></script>
+  <script src="/berber-demo/common.js"></script>
+  <script src="/berber-demo/layout.js"></script>
+  <script src="/berber-demo/site.js"></script>
+</body>
+</html>

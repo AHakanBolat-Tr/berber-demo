@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://randomuser.me https://images.unsplash.com https://berber-demo.pages.dev data:; connect-src 'self' https://berber-demo.pages.dev; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'self'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Randevu Al</title>
+  <link rel="icon" href="/berber-demo/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/berber-demo/style.css">
+</head>
+<body data-page="booking">
+  <div id="site-header"></div>
+
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">Online işlem</span>
+      <h1>Randevu <em>oluştur</em></h1>
+      <p>Dilediğiniz ustayı, günü ve saati seçerek randevunuzu ayırtın. Önümüzdeki 7 gün için randevu alabilirsiniz.</p>
+      <div class="actions"><a class="btn ghost sm" data-tel href="#"><svg class="ico" aria-hidden="true"><use href="/berber-demo/icons.svg#phone"></use></svg> Telefonla randevu: <span data-phone-text></span></a></div>
+    </div>
+  </section>
+
+  <main class="wrap page">
+    <div class="notice" id="booking-closed" hidden>Online randevu şu an kapalı. Lütfen bizi arayın: <a data-phone href="#"></a></div>
+
+    <div class="done" id="booking-done" hidden>
+      <div class="done-ico"><svg class="ico" aria-hidden="true"><use href="/berber-demo/icons.svg#check"></use></svg></div>
+      <h2>Randevunuz alındı</h2>
+      <p id="done-text"></p>
+      <div class="code-box"><small>İptal kodunuz</small><strong id="done-code"></strong></div>
+      <p>Randevunuzu iptal etmek isterseniz bu kod ve telefon numaranızla <a href="/berber-demo/iptal">iptal sayfasına</a> girin. Kodu bir yere not edin.</p>
+      <div class="row">
+        <button type="button" class="btn ghost" id="copy-code">Kodu kopyala</button>
+        <button type="button" class="btn" id="again">Yeni randevu al</button>
+      </div>
+    </div>
+
+    <form id="booking-form" class="booking" autocomplete="on" novalidate>
+      <div class="steps">
+        <fieldset>
+          <legend><span class="num">1</span> Hizmet</legend>
+          <div class="choices" id="c-service"></div>
+        </fieldset>
+        <fieldset>
+          <legend><span class="num">2</span> Uzman seçimi</legend>
+          <div class="choices" id="c-barber"></div>
+        </fieldset>
+        <fieldset>
+          <legend><span class="num">3</span> Tarih ve saat</legend>
+          <div class="days" id="days" role="group" aria-label="Gün"></div>
+          <div class="slots" id="slots" aria-live="polite"></div>
+        </fieldset>
+        <fieldset>
+          <legend><span class="num">4</span> İletişim bilgileri</legend>
+          <div class="fields">
+            <label>Ad soyad
+              <input type="text" id="f-name" required>
+            </label>
+            <label>Cep telefonu
+              <input type="tel" id="f-phone" required>
+              <span class="hint" id="phone-hint">05 ile başlayan 11 haneli numara</span>
+            </label>
+          </div>
+        </fieldset>
+      </div>
+
+      <aside class="summary">
+        <h3>Randevu özeti</h3>
+        <dl>
+          <div><dt>Hizmet</dt><dd id="sum-service">—</dd></div>
+          <div><dt>Usta</dt><dd id="sum-barber">—</dd></div>
+          <div><dt>Gün</dt><dd id="sum-date">—</dd></div>
+          <div><dt>Saat</dt><dd id="sum-time">—</dd></div>
+          <div><dt>Süre</dt><dd id="sum-minutes">—</dd></div>
+          <div class="total"><dt>Ücret</dt><dd id="sum-price">—</dd></div>
+        </dl>
+        <button class="btn block" type="submit" id="f-submit" disabled>Randevuyu onayla</button>
+        <p id="f-msg" role="status"></p>
+        <p class="small" id="policy"></p>
+      </aside>
+    </form>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="/berber-demo/api-base.js"></script>
+  <script src="/berber-demo/common.js"></script>
+  <script src="/berber-demo/layout.js"></script>
+  <script src="/berber-demo/randevu.js"></script>
+</body>
+</html>
