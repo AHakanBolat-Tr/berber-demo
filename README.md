@@ -1,8 +1,7 @@
 # Berber demo sitesi
 
-Tanıtım + online randevu demosu. Canlı adres: https://ahakanbolat-tr.github.io/berber-demo/
+Tanıtım + online randevu demosu: https://ahakanbolat-tr.github.io/berber-demo/
 
-Bu depo yalnızca statik arayüzü içerir. Randevu, ayarlar ve fotoğraflar Cloudflare'deki arka uçtan gelir.
-Berber paneli de orada çalışır (`/panel` adresi oraya yönlendirir).
+Bu sürüm tamamen statiktir, sunucu kullanmaz. Randevular sadece ziyaretçinin kendi tarayıcısında saklanır ve gerçek değildir.
 
 BolatSoftware tarafından yapılmıştır.

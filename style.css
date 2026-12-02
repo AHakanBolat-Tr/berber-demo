@@ -416,3 +416,5 @@ details > summary { cursor: pointer; font-weight: 600; }
   .bar-right .btn.sm { padding: 10px 14px; font-size: .66rem; letter-spacing: .1em; }
 }
 .info-card { align-content: start; }
+
+.demo-bar { background: #1a1611; color: #c9a77a; text-align: center; font-size: 12.5px; padding: 6px 12px; border-bottom: 1px solid #2a241b; }
